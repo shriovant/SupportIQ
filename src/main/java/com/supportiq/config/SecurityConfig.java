@@ -52,7 +52,8 @@ public class SecurityConfig {
         "https://supportiq-2p6hxwztb-ambikhashris-projects.vercel.app"
     ));
         configuration.setAllowedMethods(
-                List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
+            
+            List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
         configuration.setAllowedHeaders(List.of("*"));
         configuration.setAllowCredentials(true);
 
