@@ -48,7 +48,8 @@ public class SecurityConfig {
                 List.of(
             "http://localhost:5173",
         "http://localhost:5175",
-        "http://localhost:5176"
+        "http://localhost:5176",
+        "https://supportiq-2p6hxwztb-ambikhashris-projects.vercel.app"
     ));
         configuration.setAllowedMethods(
                 List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
