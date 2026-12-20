@@ -49,7 +49,8 @@ public class SecurityConfig {
             "http://localhost:5173",
         "http://localhost:5175",
         "http://localhost:5176",
-        "https://supportiq-2p6hxwztb-ambikhashris-projects.vercel.app"
+        "https://supportiq-2p6hxwztb-ambikhashris-projects.vercel.app",
+        "https://supportiq-eta.vercel.app"
     ));
         configuration.setAllowedMethods(
             
